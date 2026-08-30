@@ -1,0 +1,17 @@
+# Downloaded runtimes, model weights, and portable app data
+models/*.gguf
+models/*.part
+ollama/data/
+ollama/*.zip
+ollama/*.tar.*
+anythingllm_data/
+installer_data/
+anythingllm/
+anythingllm_mac/
+ollama_mac/
+
+# Local configuration and OS noise
+.env
+.DS_Store
+Thumbs.db
+*.log
